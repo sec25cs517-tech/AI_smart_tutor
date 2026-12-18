@@ -1,0 +1,6 @@
+streamlit==1.63.0
+crewai[litellm]==1.15.50
+litellm==1.105.3
+openai==2.54.0
+pypdf==7.3.0
+python-dotenv==1.2.3
